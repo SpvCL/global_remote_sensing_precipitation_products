@@ -1,0 +1,30 @@
+# --- Data: folder is tracked (via .gitkeep), the NetCDF files in it are not ---
+data/**/*.nc
+data/**/*.nc4
+
+# --- Generated figures ---
+product_comparison_kathmandu_*
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- marimo ---
+__marimo__/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+
+# --- OS ---
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+name: precipitation-products
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  # notebook framework
+  - marimo=0.25.1
+  # data handling
+  - xarray=2026.7.0
+  - pandas=3.0.6
+  - netcdf4=1.7.4
+  # Google Earth Engine access (CHIRPS, IMERG, GSMaP)
+  - earthengine-api=1.7.53
+  - xee=0.1.2
+  # Copernicus Climate Data Store access (ERA5)
+  - cdsapi=0.7.7
+  # plotting
+  - matplotlib=3.11.2
+  - cartopy=0.26.0
